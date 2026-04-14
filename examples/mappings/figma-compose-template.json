@@ -1,0 +1,84 @@
+{
+  "designSystem": "existing_figma_library",
+  "platform": "mobile",
+  "semanticMappings": {
+    "top_location_search_bar": {
+      "semanticRole": "top_location_search_bar",
+      "component": "top_location_search_bar",
+      "textSlots": {
+        "location": "location_label",
+        "placeholder": "search_placeholder"
+      }
+    },
+    "category_grid_item": {
+      "semanticRole": "category_grid_item",
+      "component": "category_grid_item",
+      "textSlots": {
+        "label": "label"
+      }
+    },
+    "coupon_card": {
+      "semanticRole": "coupon_card",
+      "component": "coupon_card",
+      "textSlots": {
+        "eyebrow": "eyebrow",
+        "title": "headline"
+      }
+    },
+    "merchant_card": {
+      "semanticRole": "merchant_card",
+      "component": "merchant_card",
+      "textSlots": {
+        "title": "title",
+        "distance": "distance",
+        "rating": "rating",
+        "sold": "sold",
+        "price": "price",
+        "originalPrice": "original_price",
+        "cta": "button_label"
+      }
+    },
+    "bottom_navigation": {
+      "semanticRole": "bottom_navigation",
+      "component": "bottom_navigation"
+    }
+  },
+  "assetMappings": {
+    "top_location_search_bar": {
+      "component": "top_location_search_bar",
+      "sourcePage": "组件",
+      "sourceName": "Top Location Search Bar",
+      "instanceStrategy": "instance",
+      "matchHint": "顶部城市+搜索+扫码组合组件",
+      "defaultVariant": "default"
+    },
+    "category_grid_item": {
+      "component": "category_grid_item",
+      "sourcePage": "组件",
+      "sourceName": "Category Entry",
+      "instanceStrategy": "instance",
+      "matchHint": "分类入口单元组件"
+    },
+    "coupon_card": {
+      "component": "coupon_card",
+      "sourcePage": "组件",
+      "sourceName": "Coupon Card",
+      "instanceStrategy": "instance",
+      "matchHint": "优惠券小卡组件"
+    },
+    "merchant_card": {
+      "component": "merchant_card",
+      "sourcePage": "组件",
+      "sourceName": "Merchant Card",
+      "instanceStrategy": "instance",
+      "matchHint": "商户卡片组件"
+    },
+    "bottom_navigation": {
+      "component": "bottom_navigation",
+      "sourcePage": "组件",
+      "sourceName": "Bottom Navigation",
+      "instanceStrategy": "component_set",
+      "matchHint": "底部导航组件或组件集"
+    }
+  }
+}

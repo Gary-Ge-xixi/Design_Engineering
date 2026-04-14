@@ -1,0 +1,32 @@
+{
+  "page": {
+    "width": 393,
+    "contentWidth": 345,
+    "padding": 24,
+    "sectionGap": 20
+  },
+  "search": {
+    "width": 223,
+    "height": 40,
+    "cornerRadius": 20,
+    "contentGap": 8
+  },
+  "category": {
+    "sectionWidth": 345,
+    "sectionPaddingX": 16,
+    "sectionPaddingY": 16,
+    "columns": 5,
+    "cellWidth": 56,
+    "iconSize": 48,
+    "iconRadius": 16,
+    "labelHeight": 16,
+    "labelGap": 8,
+    "columnGap": 8,
+    "rowGap": 18
+  },
+  "verification": {
+    "iconCenterTolerance": 1,
+    "labelCenterTolerance": 1,
+    "maxLabelLines": 1
+  }
+}
